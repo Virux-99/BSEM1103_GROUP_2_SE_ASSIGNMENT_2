@@ -56,3 +56,16 @@ For Android, configure the Android SDK and licenses, then run:
 flutter devices
 flutter run -d <android-device-id>
 ```
+
+## Android Setup
+
+Run `install_android_sdk.bat`, then `accept_android_licenses.bat`, and finally `create_android_emulator.bat`.
+
+After the emulator appears, run:
+
+```powershell
+flutter devices
+flutter run -d <emulator-device-id>
+```
+
+Place required assignment screenshots in `screenshots/`.
