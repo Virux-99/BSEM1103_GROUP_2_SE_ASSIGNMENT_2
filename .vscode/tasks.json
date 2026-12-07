@@ -1,0 +1,46 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Crisis Monitoring in Chrome",
+			"type": "shell",
+			"command": "${workspaceFolder}\\run_app.bat",
+			"problemMatcher": [],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"presentation": {
+				"reveal": "always",
+				"panel": "dedicated",
+				"focus": true
+			}
+		},
+		{
+			"label": "Install Android SDK",
+			"type": "shell",
+			"command": "${workspaceFolder}\\install_android_sdk.bat",
+			"problemMatcher": []
+		},
+		{
+			"label": "Accept Android Licenses",
+			"type": "shell",
+			"command": "${workspaceFolder}\\accept_android_licenses.bat",
+			"problemMatcher": []
+		},
+		{
+			"label": "Create Android Emulator",
+			"type": "shell",
+			"command": "${workspaceFolder}\\create_android_emulator.bat",
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Crisis Monitoring in Chrome",
+			"type": "shell",
+			"command": "${workspaceFolder}\\run_app.bat",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

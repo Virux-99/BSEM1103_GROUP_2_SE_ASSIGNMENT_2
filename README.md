@@ -1,8 +1,8 @@
-# Crisis Monitoring and Emergency Response System
+Crisis Monitoring and Emergency Response System
 
 A Flutter mobile prototype for recording and monitoring emergencies, assigning response departments, and updating incident status.
 
-## Features
+Features
 
 - Agent login with form validation
 - Emergency dashboard and status summaries
@@ -17,7 +17,7 @@ A Flutter mobile prototype for recording and monitoring emergencies, assigning r
 - GPS location capture for emergency reports
 - Numbered OpenStreetMap markers for report locations
 
-## Screens
+Screens
 
 1. Agent Login
 2. Dashboard
@@ -30,7 +30,7 @@ A Flutter mobile prototype for recording and monitoring emergencies, assigning r
 9. Facilities Management
 10. Agent Profile
 
-## Project Structure
+Project Structure
 
 - `lib/models/` — application data models
 - `lib/services/` — shared application state
@@ -40,7 +40,7 @@ A Flutter mobile prototype for recording and monitoring emergencies, assigning r
 - `lib/main.dart` — application entry point
 - `test/` — widget tests
 
-## Run the Project
+Run the Project
 
 From the project directory:
 
@@ -57,7 +57,7 @@ flutter devices
 flutter run -d <android-device-id>
 ```
 
-## Android Setup
+Android Setup
 
 Run `install_android_sdk.bat`, then `accept_android_licenses.bat`, and finally `create_android_emulator.bat`.
 
